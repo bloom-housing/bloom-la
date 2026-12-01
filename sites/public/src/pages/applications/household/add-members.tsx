@@ -9,6 +9,7 @@ import {
   OnClientSide,
   PageView,
   pushGtmEvent,
+  tIfExists,
 } from "@bloom-housing/shared-helpers"
 import { CardSection } from "@bloom-housing/ui-seeds/src/blocks/Card"
 import FormsLayout from "../../../layouts/forms"
@@ -109,9 +110,7 @@ const ApplicationAddMembers = () => {
         <ApplicationFormLayout
           listingName={listing?.name}
           heading={t("application.household.addMembers.title")}
-          subheading={
-            application.autofilled ? t("application.household.addMembers.doubleCheck") : null
-          }
+          subheading={tIfExists("application.household.addMembers.subTitle")}
           progressNavProps={{
             currentPageSection: currentPageSection,
             completedSections: application.completedSections,
