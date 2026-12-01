@@ -64,6 +64,11 @@ describe("applications pages", () => {
         screen.getByRole("heading", { name: "What unit sizes are you interested in?", level: 2 })
       ).toBeInTheDocument()
       expect(screen.getByText("Select all that apply:")).toBeInTheDocument()
+      expect(
+        screen.getByText(
+          "Select your unit size preference. Unit sizes are usually assigned based on the number of people in your household, unless a different size is necessary for a disability-related need. Your selected unit size will be used to show your preference or place you on a waitlist (for this opportunity only)."
+        )
+      ).toBeInTheDocument()
       const preferredUnitType = screen.getByRole("group", { name: "Preferred unit type" })
       expect(
         within(preferredUnitType).getByRole("checkbox", { name: "Studio" })
@@ -105,6 +110,11 @@ describe("applications pages", () => {
         screen.getByRole("heading", { name: "What unit sizes are you interested in?", level: 2 })
       ).toBeInTheDocument()
       expect(screen.getByText("Select all that apply:")).toBeInTheDocument()
+      expect(
+        screen.getByText(
+          "Select your unit size preference. Unit sizes are usually assigned based on the number of people in your household, unless a different size is necessary for a disability-related need. Your selected unit size will be used to show your preference or place you on a waitlist (for this opportunity only)."
+        )
+      ).toBeInTheDocument()
       const preferredUnitType = screen.getByRole("group", { name: "Preferred unit type" })
       expect(within(preferredUnitType).queryAllByRole("checkbox", { name: "Studio" })).toHaveLength(
         0
@@ -150,6 +160,11 @@ describe("applications pages", () => {
         screen.getByRole("heading", { name: "What unit sizes are you interested in?", level: 2 })
       ).toBeInTheDocument()
       expect(screen.getByText("Select all that apply:")).toBeInTheDocument()
+      expect(
+        screen.getByText(
+          "Select your unit size preference. Unit sizes are usually assigned based on the number of people in your household, unless a different size is necessary for a disability-related need. Your selected unit size will be used to show your preference or place you on a waitlist (for this opportunity only)."
+        )
+      ).toBeInTheDocument()
       const preferredUnitType = screen.getByRole("group", { name: "Preferred unit type" })
       expect(
         within(preferredUnitType).getByRole("checkbox", { name: "Studio" })
