@@ -7,6 +7,7 @@ import {
   OnClientSide,
   PageView,
   pushGtmEvent,
+  tIfExists,
 } from "@bloom-housing/shared-helpers"
 import { t } from "@bloom-housing/ui-components"
 import { HouseholdMemberForm } from "../../../components/applications/HouseholdMemberForm"
@@ -111,9 +112,7 @@ const ApplicationAddMembers = () => {
         <ApplicationFormLayout
           listingName={listing?.name}
           heading={t("application.household.addMembers.title")}
-          subheading={
-            application.autofilled ? t("application.household.addMembers.doubleCheck") : null
-          }
+          subheading={tIfExists("application.household.addMembers.subTitle")}
           progressNavProps={{
             currentPageSection: currentPageSection,
             completedSections: application.completedSections,

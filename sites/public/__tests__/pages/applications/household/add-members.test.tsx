@@ -26,6 +26,11 @@ describe("applications pages", () => {
       const { getByText } = render(<ApplicationAddMembers />)
 
       expect(getByText("Tell us about your household")).toBeInTheDocument()
+      expect(
+        getByText(
+          "Review the information for your household members. Include everyone who will live in the unit, including any live-in aides or attendants."
+        )
+      ).toBeInTheDocument()
       expect(getByText("Edit")).toBeInTheDocument()
       expect(getByText("Add Household Member", { exact: false })).toBeInTheDocument()
     })
